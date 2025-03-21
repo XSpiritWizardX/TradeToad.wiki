@@ -66,3 +66,6 @@ Ref: "watchlist"."stock_id" < "stocks"."id"
 Ref: "transactions"."user_id" > "users"."id"
 
 Ref: "transactions"."stock_id" - "stocks"."id"
+
+
+# END OF WIKI PAGE
