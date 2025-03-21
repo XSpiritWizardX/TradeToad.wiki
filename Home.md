@@ -21,15 +21,15 @@ Clicking on a stock will bring you to the stock details page, showing the curren
 Users can search for a stock by name.
 
 ## Included Documents within this wiki
-Feature List
-DB SCHEMA
+Feature List, 
+DB SCHEMA, 
 USER STORIES
 
 
 ## Development Team
-Dustin Bovee
-Robert Weekes
-Heather Davidson
+Dustin Bovee, 
+Robert Weekes, 
+Heather Davidson, 
 Farva Scott
 
 ### Team Roles
