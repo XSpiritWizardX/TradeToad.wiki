@@ -23,7 +23,8 @@ Users can search for a stock by name.
 ## Included Documents within this wiki
 * Feature List, 
 * DB SCHEMA, 
-* USER STORIES
+* USER STORIES,
+* Project Evaluation
 
 
 ## Development Team
