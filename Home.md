@@ -1,5 +1,5 @@
-### Welcome to the TradeToad wiki!
+# Welcome to the TradeToad wiki!
 
 ## database schema
 
-# WIKI PAGE IDK
+### WIKI PAGE IDK
