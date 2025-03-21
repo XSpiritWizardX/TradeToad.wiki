@@ -21,20 +21,25 @@ Clicking on a stock will bring you to the stock details page, showing the curren
 Users can search for a stock by name.
 
 ## Included Documents within this wiki
-Feature List, 
-DB SCHEMA, 
-USER STORIES
+* Feature List, 
+* DB SCHEMA, 
+* USER STORIES
 
 
 ## Development Team
-Dustin Bovee, 
-Robert Weekes, 
-Heather Davidson, 
-Farva Scott
+* Dustin Bovee, 
+* Robert Weekes, 
+* Heather Davidson, 
+* Farva Scott
 
 ### Team Roles
 Each member of this development team will be working on each feature together as a group.... there is no dedicated backend or frontend team. 
 There is no scrum master or project lead. We all acknowledge and accept these terms and conditions for the team. 
 *** We are all responsible for the success ... or failure of this project.
+
+## Project Timeline
+
+* official project start date --- APRIL 7, 2025
+* official project deadline --- APRIL 21, 2025
 
 # END OF WIKI PAGE
