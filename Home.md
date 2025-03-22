@@ -1,7 +1,9 @@
 # Welcome to the TradeToad wiki!
 
+## Live Link = https://tradetoad.onrender.com
+
 ## Welcome to Trade Toad, your new personal investment platform for learning. 
-Trading Toad is founded March 2025.  
+Trade Toad 
 ### Intended Use
 The intended use of this web app is to showcase our talents to recruiters... Showcasing skills like backend development with flask and sqlalchemy, front end development with react-redux, and containerization with docker...
 Trading Toad is not an actual investment platform. We will never ask for your passwords, credit card numbers, bank information, or any private information. 
