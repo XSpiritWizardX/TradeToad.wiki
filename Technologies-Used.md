@@ -4,5 +4,43 @@ We will try to answer questions like
 
 * "What did I enjoy about using this technology?" 
 * "What were some of the challenges faced when using the technologies?"
-* "how would you change the technology to make it better?"
-* ""
+* "What feature could make this technology better?"
+* "How difficult was the technology?"
+.... 
+
+## Dustin
+### Question 
+answers
+### Question
+answers
+### Question
+answers
+
+
+## Robert
+### Question 
+answers
+### Question
+answers
+### Question
+answers
+
+
+## Heather
+### Question 
+answers
+### Question
+answers
+### Question
+answers
+
+
+## Farva
+### Question 
+answers
+### Question
+answers
+### Question
+answers
+
+#END OF WIKI PAGE
