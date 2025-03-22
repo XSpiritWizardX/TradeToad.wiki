@@ -43,4 +43,15 @@ answers
 ### Question
 answers
 
+
+## Group's input
+### Best technologies 
+answers
+### Easiest technologies
+answers
+### Not so good technologies
+answers
+
+
+*
 #END OF WIKI PAGE
