@@ -43,10 +43,16 @@ Clicking on a stock will bring you to the stock details page, showing the curren
 Users can search for a stock by name.
 
 ## Included Documents within this wiki
+* Best Code Snippets,
+* Challenges Faced,
+* Technologies Used,
 * Feature List, 
-* DB SCHEMA, 
+* Feature Discussion,
+* Database Schema, 
 * USER STORIES,
 * Project Evaluation
+
+
 
 
 ## Development Team
