@@ -1,1 +1,1 @@
-Challenges faced and how we solved them
+Discussion of both challenges faced and the way the team solved them
