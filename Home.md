@@ -62,8 +62,7 @@ Users can search for a stock by name.
 * Farva Scott
 
 ### Team Roles
-Each member of this development team will be working on each feature together as a group.... there is no dedicated backend or frontend team. 
-There is no scrum master or project lead. We all acknowledge and accept these terms and conditions for the team. 
+Each member of this development team will be working on each feature together as a group.... there is no dedicated backend or frontend team.  
 *** We are all responsible for the success ... or failure of this project.
 
 ## Project Timeline
