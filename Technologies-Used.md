@@ -8,6 +8,18 @@ We will try to answer questions like
 * "How difficult was the technology?"
 .... 
 
+## List of technologies used
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+
+
+
 ## Dustin
 ### Question 
 answers
