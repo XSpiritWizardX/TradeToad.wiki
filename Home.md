@@ -1,7 +1,7 @@
 # Welcome to the TradeToad wiki!
 
 ## Live Link = https://tradetoad.onrender.com
-
+## Score Card = https://docs.google.com/spreadsheets/d/1LEo8fvagS0C1CYbCv1TjlcTCVm0mepi0wzotv_KhjsM/edit?usp=sharing
 ## Welcome to Trade Toad, your new personal investment platform for learning. 
 Trade Toad 
 ### Intended Use
