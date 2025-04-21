@@ -2,7 +2,7 @@
 
 ## Live Link = https://tradetoad.onrender.com
 ## Score Card = https://docs.google.com/spreadsheets/d/1LEo8fvagS0C1CYbCv1TjlcTCVm0mepi0wzotv_KhjsM/edit?usp=sharing
-## Welcome to Trade Toad, your new personal investment platform for learning. 
+## Welcome to Trade Toad, your new personal learning platform for investing. 
 Trade Toad 
 ### Intended Use
 The intended use of this web app is to showcase our talents to recruiters... Showcasing our Full-Stack Software Engineering skills.
